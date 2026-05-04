@@ -1,0 +1,1 @@
+{{ jaffle_shop.union_tables_by_prefix(database='raw', schema='your_schema', prefix='your_prefix'  ) }}
